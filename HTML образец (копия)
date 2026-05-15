@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Обратные клапаны КВАНТ</title>
+<style>
+body{
+    font-family:"Times New Roman",serif;
+    font-size:14pt;
+    line-height:1.5;
+    margin:50px;
+    text-align:justify; /* выравнивание по ширине */
+}
+h1,h2{
+    text-align:center;
+    margin-top: 50px
+}
+img {
+  /* Свойство: значение; — задаёт конкретный внешний вид */
+  display: block;          /* Сделать блочным элементом */
+  margin-left: auto;       /* Левый отступ — автоматический */
+  margin-right: auto;      /* Правый отступ — автоматический */
+  width: 300px;            /* Ширина — 300 пикселей */
+  border-radius: 10px;     /* Скругление углов — 10 пикселей */
+}
+
+figure {
+            margin: 30px 0;
+            text-align: center;
+            counter-increment: fig-counter;
+        }
+        
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 12px rgba(0,0,0,0.15);
+             cursor: pointer;
+               transition: opacity 0.3s; /* Добавлено: плавное затухание */
+        }
+        
+        figcaption {
+            font-size: 12px;
+            color: rgba(0, 0, 0, 1);
+            margin-top: 12px;
+            font-style: Times New Roman;
+        }
+        
+        /* Автоматическая нумерация */
+        figcaption::before {
+            content: "Рисунок " counter(fig-counter) " — ";
+            font-style: Times New Roman;
+            font-weight: 400;
+        }
+        
+        body {
+            counter-reset: fig-counter;
+        }
+  ul, ol {
+    line-height: 2;
+    font-size:12pt;
+    font-style: Times New Roman;
+    
+  }
+.modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            cursor: pointer;
+        }
+        
+        /* КОНТЕЙНЕР для изображения и подписи */
+        .modal-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            max-width: 90%;
+            max-height: 90%;
+        }
+        
+        /* Изображение внутри контейнера */
+        .modal-content img {
+          max-width: 95%;
+    max-height: 85vh;   /* 85% высоты экрана */
+    object-fit: contain;       /* Сохраняет пропорции */
+    display: block;
+           
+        }
+        
+        /* Подпись ПОД изображением (не поверх) */
+        .modal-caption {
+            margin-top: 15px;
+            color: white;
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+            background: rgba(0, 0, 0, 0.0);
+            padding: 6px 15px;
+            border-radius: 6px;
+            font-style: Times New Roman;
+            text-align: center;
+            max-width: 100%;
+            word-wrap: break-word;
+        }
+        
+        /* Подсказка закрытия (остаётся внизу экрана) */
+        .close-hint {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-family: Times New Roman, sans-serif;
+            font-size: 11px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 8px 16px;
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+
+</style>
+</head>
+<body>
+
+<h1>КАК ПРАВИЛЬНО ВЫБИРАТЬ МАТЕРИАЛ УПЛОТНИТЕЛЬНЫХ КОЛЕЦ ДЛЯ РАБОЧИХ СРЕД ?</h1>
+
+<div style="background: transparent;">
+    <strong>Содержание</strong>
+    <ol style="margin: 10px 0 5px 20px;">
+        <li><a href="#desc">Температурный диапазон</a></li>
+        <li><a href="#specs">Химическая стойкость</a></li>
+        <li><a href="#materials">Давление и механические нагрузки</a></li>
+    </ol>
+</div>
+
+<p>
+ <strong>  <a href="https://kvant-pkf.ru/"> Уплотнительные кольца (манжеты)</a> </strong> играют ключевую роль в обеспечении герметичности трубопроводных систем, арматуры и оборудования. От правильного выбора материала зависит не только надёжность соединений, но и срок службы всей системы.
+
+<p>
+Основные критерии подбора уплотнительных манжет:
+</p>
+<figure>
+<img src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_693bba0d03b80543163fd5d3_693bba43bbf98f113482d6e2/scale_1200" alt="Уплотнения к затвору"> 
+<figcaption>Общий вид дискового затвора Квант</figcaption>
+</figure>
+
+<h3 id="desc">1. Температурный диапазон.</h3>
+
+</p>
+Каждый материал имеет свой предел рабочих температур.
+
+</p>
+<ul>
+  <li><strong>EPDM</strong> (синтетический каучук) — подходит для воды и пара до +110 °C,</li>
+  <li><strong>NBR</strong> (нитрил-бутадиеновый каучук) — для масел и топлива до +100 °C,</li>
+  <li><strong>VITON</strong> (эластомер на основе фторкаучука) — выдерживает до +200 °C,</li>
+  <li><strong>PTFE</strong> (политетрафторэтилен) — работает при экстремальных температурах от −80 °C до +200 °C.</li>
+</ul>
+</p>
+
+<figure>
+<img src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_693bba0d03b80543163fd5d3_693bbb5730dc332c4820aa42/scale_1200" alt="Уплотнения к затвору">
+<figcaption>Уплотнения к затвору</figcaption>
+</figure>
+
+<h3> 1. Что делает обратный клапан и почему без него нельзя? </h3>
+
+ Обратный клапан нужен для того, чтобы пропускать поток только в одном направлении и автоматически перекрывать проход при попытке среды пойти назад.
+
+Проще говоря: насос остановился — клапан закрылся; давление в линии изменилось — клапан не дал потоку “откатиться” обратно; система получила защиту от аварийных режимов. Это особенно важно для:
+
+<ul>
+<li> насосных станций;</li>
+<li> систем водоснабжения;</li>
+<li> отопления и теплоснабжения;</li>
+<li> вентиляции и кондиционирования;</li>
+<li> технологических линий;</li>
+</ul>
+
+</p> 
+Обратный клапан КВАНТ работает автоматически, без ручного управления и без внешнего привода. Это делает его простым надежным и удобным элементом трубопровода.
+Двустворчатые межфланцевые клапаны отличаются компактностью,
+быстрым закрытием створок и удобством монтажа. Используются
+в системах водоснабжения, отопления и промышленных трубопроводах.
+</p>
+
+
+<h2>Одностворчатые клапаны</h2>
+
+<p>
+Одностворчатые клапаны КВАНТ применяются в инженерных системах,
+где требуется надежное и простое решение. Корпус выполняется
+из стали или нержавеющей стали, а уплотнение VITON обеспечивает
+устойчивость к высоким температурам.
+</p>
+
+<p>
+    <strong>📚 Техническая документация:</strong>
+</p>
+<p>
+    <a href="https://kvant-pkf.ru/uploads/files/59/kvant_catalog.pdf" 
+       download 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       style="display: inline-flex; align-items: center; gap: 10px; background-color: #0066cc; color: white; padding: 5px 10px; text-decoration: none; border-radius: 6px; font-weight: bold; font-family: Times New Roman, sans-serif;">
+        📥 Полный каталог продукции KVANT (PDF, ~15 МБ)
+    </a>
+</p>
+
+<!-- МОДАЛЬНОЕ ОКНО (изменённая структура) -->
+<div id="imageModal" class="modal" onclick="closeModal()">
+    <div class="modal-content">
+        <img id="modalImage" src="" alt="Увеличенное изображение">
+        <div id="modalCaption" class="modal-caption"></div>
+    </div>
+    <div class="close-hint">✖ Нажмите в любом месте, чтобы закрыть</div>
+</div>
+
+<script>
+    function openModal(imgSrc, captionText) {
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        const modalCaption = document.getElementById('modalCaption');
+        modal.style.display = 'block';
+        modalImg.src = imgSrc;
+        modalCaption.textContent = captionText;
+        document.body.style.overflow = 'hidden';
+    }
+    
+    function closeModal() {
+        const modal = document.getElementById('imageModal');
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+    
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            closeModal();
+        }
+    });
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        const allFigures = document.querySelectorAll('figure');
+        allFigures.forEach(figure => {
+            const img = figure.querySelector('img');
+            const caption = figure.querySelector('figcaption');
+            
+            if (img) {
+                img.onclick = function(event) {
+                    event.stopPropagation();
+                    const captionText = caption ? caption.innerText : '';
+                    openModal(this.src, captionText);
+                };
+            }
+        });
+    });
+
+</script>
+
+</body>
+</html>
+
+
